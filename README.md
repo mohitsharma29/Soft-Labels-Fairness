@@ -2,4 +2,4 @@ Code to reproduce experiments from the paper "Practical Estimation of the Bayes 
 
 https://openreview.net/forum?id=kTv8UGGoPJ
 
-![Neurips Poster](https://drive.google.com/file/d/1nhoEBRrjfN1mv6RNjUCSNmeQFYtBUdhK/view?usp=drive_link)
+![Neurips Poster](https://drive.google.com/uc?export=view&id=1nhoEBRrjfN1mv6RNjUCSNmeQFYtBUdhK)
